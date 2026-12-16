@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zhrharlamov-ops.github.io/BlockOps-RU/sitemap.xml
